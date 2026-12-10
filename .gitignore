@@ -1,0 +1,11 @@
+# أدوات محلية
+.claude/
+.vercel/
+
+# ملفات النظام والمحرّرات
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
